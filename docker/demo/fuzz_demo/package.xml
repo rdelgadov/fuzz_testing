@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>fuzz_demo</name>
+  <version>0.0.1</version>
+  <description>Example SMACH behavior with seeded bugs, used to demonstrate the fuzz_testing grammar fuzzer.</description>
+  <maintainer email="noreply@example.com">osrr</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>smach</exec_depend>
+</package>
